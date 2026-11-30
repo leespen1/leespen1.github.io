@@ -1,14 +1,16 @@
 +++
 title = "Resume / CV — Spencer Lee | Computational Mathematics"
 page_title = "Resume / CV"
-description = "Spencer Lee's academic CV — research experience, publications, conference talks, awards, and education in computational mathematics at Michigan State University."
+description = "Spencer Lee's academic CV — research experience, awards, and education in computational mathematics at Michigan State University."
 tags = ["CV", "resume"]
 +++
 
 Click [here](/assets/pdf/SpencerLeeResume.pdf) to download my resumé (last updated August 2026).
 
-Click [here](/assets/pdf/SpencerLeeCV.pdf) to download my CV in PDF format, or
+Click [here](/assets/pdf/SpencerLeeCV.pdf) to download my extended CV in PDF format, or
 read the web version below.
+
+My publications, talks, and posters are listed on the [Publications](/Publications/) page.
 
 \toc
 
@@ -108,28 +110,6 @@ Paul and Wilma Dressel Endowed Scholarship for Mathematics (\$1,250)
 @@
 @@
 @@
-
-## Publications
-
-### Published Articles
-
-{{cv_publications}}
-
-### Submitted Articles
-
-{{cv_submitted_articles}}
-
-## Technical Reports and White Papers
-
-{{cv_techreports}}
-
-## Talks
-
-{{cv_talks}}
-
-## Posters
-
-{{cv_posters}}
 
 ## Skills
 
